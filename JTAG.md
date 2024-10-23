@@ -3,11 +3,11 @@
 (ADD INTRO HERE)
 
 ## Table of Contents
-* [What is JTAG?](what-is-jtag)
-* [How JTAG Works](how-jtag-works)
-* [Identifying JTAG](identifying-jtag)
-* [Interfacing](interfacing)
-* [Next Steps](next-steps)
+* [What is JTAG?](JTAG#what-is-jtag)
+* [How JTAG Works](JTAG#how-jtag-works)
+* [Identifying JTAG](JTAG#identifying-jtag)
+* [Interfacing](JTAG#interfacing)
+* [Next Steps](JTAG#next-steps)
 
 
 
