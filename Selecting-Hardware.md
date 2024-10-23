@@ -10,12 +10,12 @@
 
 
 # Arduino
-* Table here for summary, and links to Arudino section in wiring diagram page
+* Table here for summary, and basic wiring diagram 
 
 
 
 # Raspberry Pi
-* Table here for summary, and links to Raspberry Pi section in wiring diagram page
+* Table here for summary, and basic wiring diagram
 
 
 
