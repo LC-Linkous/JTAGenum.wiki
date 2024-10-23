@@ -8,7 +8,7 @@
 * [Identifying JTAG](JTAG#identifying-jtag)
 * [Interfacing](JTAG#interfacing)
 * [Next Steps](JTAG#next-steps)
-
+* [References](JTAG#references)
 
 
 # What is JTAG?
@@ -36,4 +36,7 @@
 
 # Next Steps 
 
+
+
+# References
 
